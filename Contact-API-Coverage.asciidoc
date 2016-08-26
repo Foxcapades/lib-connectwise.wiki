@@ -1,0 +1,99 @@
+[cols="h,12*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Authenticate
+| Delete
+| Find
+| Get
+| GetAll
+| Load
+| Remove
+| Request
+| Set
+| Update
+
+| Avatar Image
+5+|
+| :x:
+6+|
+
+| Communication Item
+|
+| :x:
+|
+| v0.0.7
+|
+| :x:
+| :x:
+5+|
+
+| Contact
+|
+| :x:
+| :x:
+| v0.0.7
+| :x:
+| :x:
+|
+| :x:
+4+|
+
+| Contact To/From Group
+| :x:
+7+|
+| :x:
+3+|
+
+| Count
+4+|
+| :x:
+7+|
+
+| Default Communication Item
+10+|
+| :x:
+|
+
+| Note
+|
+| :x:
+|
+| v0.0.7
+|
+| :x:
+| :x:
+5+|
+
+| Communication Types And Description
+6+|
+| :x:
+5+|
+
+| Portal Config Settings
+5+|
+| :x:
+6+|
+
+| Password
+9+|
+| :x:
+2+|
+
+| Portal Login Customizations
+5+|
+| :x:
+6+|
+
+| Portal Security
+5+|
+| :x:
+6+|
+
+| Presence Status
+5+|
+| :x:
+5+|
+| :x:
+|===
