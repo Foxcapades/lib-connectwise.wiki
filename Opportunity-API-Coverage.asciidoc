@@ -25,7 +25,8 @@
 | Forecast
 2+|
 | v0.0.7
-4+
+4+|
+
 | Forecast and Recurring Revenue
 | :x:
 | :x:
