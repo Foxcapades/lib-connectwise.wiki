@@ -1,0 +1,68 @@
+[cols="h,9*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Delete
+| Find
+| Get
+| Load
+| Remove
+| Set
+| Update
+
+| Price Break
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+|
+|
+|
+|
+
+| Pricing Detail
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+|
+|
+|
+|
+
+| Pricing Schedule
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+|
+| :x:
+| :x:
+|
+
+| Product
+| :x:
+| :x:
+| v0.0.3
+| v0.0.3
+| :x:
+| :x:
+|
+|
+| :x:
+
+| Product Picked and Shipped
+|
+| :x:
+| v0.0.7
+|
+| :x:
+|
+|
+|
+|
+|===
