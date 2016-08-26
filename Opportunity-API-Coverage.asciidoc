@@ -10,13 +10,9 @@
 | Update
 
 | Count
-|
-|
-|
+3+|
 | :x:
-|
-|
-|
+3+|
 
 | Document
 | :x:
@@ -24,25 +20,16 @@
 | v0.0.7
 |
 | :x:
-|
-|
+2+|
 
 | Forecast
-|
-|
+2+|
 | v0.0.7
-|
-|
-|
-|
-
+4+
 | Forecast and Recurring Revenue
 | :x:
 | :x:
-|
-|
-|
-|
+4+|
 | :x:
 
 | Opportunity
@@ -58,35 +45,21 @@
 | :x:
 | :x:
 | v0.0.7
-|
-|
-|
+3+|
 | :x:
 
 | Note
-|
-|
+2+|
 | v0.0.7
-|
-|
-|
-|
+4+|
 
 | Recurring Revenue
-|
-|
+2+|
 | v0.0.7
-|
-|
-|
-|
+4+|
 
 | Team Member
-|
-|
+2+|
 | v0.0.7
-|
-|
-|
-|
+4+|
 |===
