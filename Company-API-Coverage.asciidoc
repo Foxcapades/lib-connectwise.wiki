@@ -1,0 +1,79 @@
+[cols="h,9*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Delete
+| Find
+| Get
+| GetAll
+| Load
+| Set
+| Update
+
+| Company
+| v0.0.4
+| :x:
+| v0.0.6
+| v0.0.1
+| v0.0.7
+|
+| :x:
+|
+| :x:
+
+| Custom Field
+|
+| :x:
+|
+|
+|
+|
+|
+|
+|
+
+| Default Contact
+|
+|
+|
+|
+|
+|
+|
+| :x:
+|
+
+| Note
+|
+| :x:
+| v0.0.7
+|
+| :x:
+| :x:
+|
+|
+|
+
+| Profile
+|
+|
+|
+|
+| :x:
+|
+|
+|
+| :x:
+
+| Team
+|
+| :x:
+| v0.0.7
+|
+| :x:
+|
+|
+|
+|
+|===
