@@ -1,5 +1,3 @@
-= Activity API Support
-
 [cols="h,7*", options="header"]
 |===
 | Type
