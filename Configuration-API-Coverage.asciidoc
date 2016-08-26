@@ -1,0 +1,56 @@
+[cols="h,7*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Delete
+| Find
+| Get
+| Load
+| Update
+
+| Configuration
+| :x:
+| :x:
+| v0.0.7
+| :x:
+| :x:
+| :x:
+| :x:
+
+| Count
+|
+|
+|
+| :x:
+|
+|
+|
+
+| Type
+| :x:
+| :x:
+| v0.0.7
+| :x:
+| :x:
+| :x:
+| :x:
+
+| Type Question
+|
+|
+| v0.0.7
+|
+|
+|
+|
+
+| Possible Response
+|
+|
+| v0.0.7
+|
+|
+|
+|
+|===
