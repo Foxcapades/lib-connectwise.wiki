@@ -1,0 +1,81 @@
+= Agreement API Support
+
+[cols="h,5*", options="header"]
+|===
+| Type
+| Add or Remove
+| Add or Update
+| Delete
+| Find
+| Get
+
+| Addition
+|
+| v0.0.4
+| v0.0.7
+| v0.0.7
+| :x:
+
+| Adjustment
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+
+| Agreement
+|
+| v0.0.3
+| v0.0.7
+| v0.0.1
+| :x:
+
+| Board Default
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+
+| Exclusion
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+
+| Site
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+
+| Work Role
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+
+| Work Role Exclusion
+| :x:
+|
+|
+|
+| :x:
+
+| Work Type
+|
+| :x:
+| v0.0.7
+| :x:
+| :x:
+
+| Work Type Exclusion
+| :x:
+| 
+| 
+| 
+| :x:
+|===
