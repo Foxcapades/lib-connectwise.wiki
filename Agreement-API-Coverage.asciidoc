@@ -1,5 +1,3 @@
-= Agreement API Support
-
 [cols="h,5*", options="header"]
 |===
 | Type
