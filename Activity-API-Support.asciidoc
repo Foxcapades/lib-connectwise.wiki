@@ -1,0 +1,23 @@
+= Activity API Support
+
+[cols="h,7*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Delete
+| Find
+| Get
+| Load
+| Update
+
+
+| Activity
+| :x:
+| :x:
+| v0.0.7
+| :x:
+| :x:
+| :x:
+| :x:
+|===
