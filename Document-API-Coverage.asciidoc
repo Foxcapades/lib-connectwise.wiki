@@ -1,0 +1,14 @@
+[cols="h,4*", options="header"]
+|===
+| Type
+| Add
+| Delete
+| Find
+| Get
+
+| Document
+| :x:
+| v0.0.7
+| :x:
+| :x:
+|===
