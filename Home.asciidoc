@@ -1,1 +1,59 @@
-.
+== Example Using Find Endpoints
+[[app-listing]]
+[source,java]
+.example.java
+----
+  /**
+   * Search for and retrieve all products in Connectwise that are used in
+   * additions with a names starting with the string "TEST".
+   *
+   * @return Products found;
+   */
+  public List < Product > example()
+  {
+    final ConnectwiseApi   connectwise;
+    final String           productIdList;
+    final List < Product > foundProducts;
+
+    connectwise = new ConnectwiseApi(
+      new SoapConfig(
+        "MyCompany",
+        "User",
+        "Pass",
+        "https://mycwinstance.example.com/v4_6_release/apis/2.0/"
+      )
+    );
+
+    foundProducts = new ArrayList <>();
+
+    try {
+
+      // Search ConnectWise for additions starting with "TEST"
+      // Then pull the Product Id value from each addition and
+      // build a comma separated list of Product Id values for
+      // use in the second ConnectWise query.
+      productIdList = connectwise.agreement()                        // "Agreement" Api
+        .find()                                                      // "Find" Action
+        .additions()                                                 // "Addition" Type
+        .setConditions("AgreementName LIKE 'TEST%'")                 // Search Conditions
+        .submit()                                                    // Submit query to ConnectWise
+        .stream()                                                    // Java 8 stream
+        .map(addition -> Integer.toString(addition.getProductId()))  // Pull only the ID from each Addition Object
+        .collect(Collectors.joining(","));                           // Join IDs into comma separated string
+
+      // Take the retrieved Product Id string and use it to fetch
+      // a full Product instance for each ID from ConnectWise.
+      connectwise.product()                                          // "Product" Api
+        .find()                                                      // "Find" Action
+        .products()                                                  // "Product" Type
+        .setConditions("ProductId IN (" + productIdList + ")")       // Search Conditions
+        .submit()                                                    // Submit query to ConnectWise
+        .forEach(foundProducts::add);                                // Append each Product object to foundProducts
+
+    } catch ( IOException e ) {
+      e.printStackTrace();
+    }
+
+    return foundProducts;
+  }
+----
