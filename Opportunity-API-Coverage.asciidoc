@@ -1,0 +1,92 @@
+[cols="h,7*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Delete
+| Find
+| Get
+| Load
+| Update
+
+| Count
+|
+|
+|
+| :x:
+|
+|
+|
+
+| Document
+| :x:
+|
+| v0.0.7
+|
+| :x:
+|
+|
+
+| Forecast
+|
+|
+| v0.0.7
+|
+|
+|
+|
+
+| Forecast and Recurring Revenue
+| :x:
+| :x:
+|
+|
+|
+|
+| :x:
+
+| Opportunity
+| :x:
+| :x:
+| v0.0.7
+| :x:
+| :x:
+| :x:
+| :x:
+
+| Item
+| :x:
+| :x:
+| v0.0.7
+|
+|
+|
+| :x:
+
+| Note
+|
+|
+| v0.0.7
+|
+|
+|
+|
+
+| Recurring Revenue
+|
+|
+| v0.0.7
+|
+|
+|
+|
+
+| Team Member
+|
+|
+| v0.0.7
+|
+|
+|
+|
+|===
