@@ -1,0 +1,21 @@
+[cols="h,7*", options="header"]
+|===
+| Type
+| Add
+| Add or Update
+| Delete
+| Find
+| Get
+| Load
+| Update
+
+
+| Entry
+| :x:
+| :x:
+| :x:
+| :x:
+| v0.0.10
+| :x:
+| :x:
+|===
