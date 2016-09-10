@@ -16,12 +16,10 @@
     final List < Product > foundProducts;
 
     connectwise = new ConnectwiseApi(
-      new SoapConfig(
-        "MyCompany",
-        "User",
-        "Pass",
-        "https://mycwinstance.example.com/v4_6_release/apis/2.0/"
-      )
+      "MyCompany",
+      "User",
+      "Pass",
+      "https://mycwinstance.example.com/"
     );
 
     foundProducts = new ArrayList <>();
