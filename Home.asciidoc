@@ -32,8 +32,7 @@
       // Then pull the Product Id value from each addition and
       // build a comma separated list of Product Id values for
       // use in the second ConnectWise query.
-      productIdList = connectwise.agreement()                        // "Agreement" Api
-        .find()                                                      // "Find" Action
+      productIdList = connectwise.find                               // "Find" Action
         .additions()                                                 // "Addition" Type
         .setConditions("AgreementName LIKE 'TEST%'")                 // Search Conditions
         .submit()                                                    // Submit query to ConnectWise
@@ -43,8 +42,7 @@
 
       // Take the retrieved Product Id string and use it to fetch
       // a full Product instance for each ID from ConnectWise.
-      connectwise.product()                                          // "Product" Api
-        .find()                                                      // "Find" Action
+      connectwise.find                                               // "Find" Action
         .products()                                                  // "Product" Type
         .setConditions("ProductId IN (" + productIdList + ")")       // Search Conditions
         .submit()                                                    // Submit query to ConnectWise
